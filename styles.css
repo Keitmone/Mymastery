@@ -82,12 +82,15 @@ figcaption span { font-size: 14px; color: var(--soft); }
 .lightbox img { width: 100%; max-height: calc(100dvh - 106px); object-fit: contain; }
 .lightbox p { padding: 8px 50px 0 0; }
 .lightbox-close { position: absolute; top: 17px; right: 17px; width: 44px; height: 44px; display: grid; place-items: center; color: var(--ink); background: var(--bg); border: 1px solid #777080; border-radius: 9px; }
-.contact-grid { display: grid; grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr); gap: clamp(24px, 6vw, 85px); }
+.about-section { border-top: 1px solid var(--line); }
+.about-grid, .contact-grid { display: grid; gap: clamp(24px, 6vw, 85px); }
+.about-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 320px); align-items: center; }
+.about-grid h2 { margin-top: 0; }
+.contact-grid { grid-template-columns: minmax(0, .86fr) minmax(0, 1.14fr); }
 .portrait {
   width: min(100%, 320px);
   height: auto;
   aspect-ratio: 10 / 9;
-  margin-top: 24px;
   border: 1px solid var(--line);
   border-radius: 12px;
   object-fit: cover;
@@ -126,7 +129,7 @@ textarea { min-height: 108px; resize: vertical; }
   .site-nav { display: grid; justify-items: start; gap: 4px 14px; grid-template-columns: repeat(2, 1fr); flex-basis: 100%; padding-bottom: 10px; }
   .topbar-inner:has(.menu-toggle:not([hidden])) .site-nav { position: absolute; top: 100%; left: 0; right: 0; padding: 10px 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); }
   .site-nav a { width: 100%; padding: 10px 0; }
-  .hero, .contact-grid { grid-template-columns: 1fr; }
+  .hero, .about-grid, .contact-grid { grid-template-columns: 1fr; }
   .hero { padding-block: 36px 39px; }
   .hero-copy { padding: 0; }
   .hero-media { aspect-ratio: 1.38; }
