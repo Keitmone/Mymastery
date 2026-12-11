@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121117">
+  <meta name="description" content="Паяльная — ремонт телефонов, инженерных калькуляторов и игровых приставок. Расскажите, что случилось с устройством.">
+  <title>Паяльная — ремонт электроники</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="contacts.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#home">К содержанию</a>
+  <svg class="icon-library" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="icon-chip" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="10" y="10" width="4" height="4" rx=".5"/><path d="M9 3v3m6-3v3M9 18v3m6-3v3M3 9h3m-3 6h3m12-6h3m-3 6h3"/></symbol>
+    <symbol id="icon-arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="icon-diagonal" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+    <symbol id="icon-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.4"/><path d="M10.5 18h3"/></symbol>
+    <symbol id="icon-calculator" viewBox="0 0 24 24"><rect x="5.5" y="2.5" width="13" height="19" rx="2"/><path d="M9 6h6v3H9zm0 7h1m4 0h1m-6 4h1m4 0h1"/></symbol>
+    <symbol id="icon-gamepad" viewBox="0 0 24 24"><path d="M7 7h10c2 0 3 1.4 3.5 3.3l1 4.1c.6 2.5-2 3.8-3.6 2.3L15.8 15H8.2l-2.1 1.7c-1.6 1.5-4.2.2-3.6-2.3l1-4.1C4 8.4 5 7 7 7zM8 9.5v4m-2-2h4m5.5-1.5h.1m2.4 2h.1"/></symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></symbol>
+    <symbol id="icon-telegram" viewBox="0 0 24 24"><path d="m3 11 18-7-3.8 16-5.3-4-2.8 2.5.4-4.7L18 7l-10 5.9L3 11Z"/></symbol>
+    <symbol id="icon-vk" viewBox="0 0 24 24"><path d="M3 7c.2 6 3.5 10 9 10h.6v-3.5c2 .2 3.6 1.6 4.5 3.5H21c-1-2.8-3-4.1-4.2-4.7 1.4-.8 2.9-2.6 3.5-5.3h-3.6c-.7 2-2.3 3.8-4.1 4V7H9.2v6.2C7.2 12.7 6.1 10 6 7Z"/></symbol>
+    <symbol id="icon-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-handset" viewBox="0 0 24 24"><path d="M7 3H4.4C3.6 3 3 3.6 3 4.4 3 13.6 10.4 21 19.6 21c.8 0 1.4-.6 1.4-1.4V17l-5-2-1.7 1.7a14 14 0 0 1-7-7L9 8 7 3Z"/></symbol>
+  </svg>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#home"><span class="brand-icon"><svg><use href="#icon-chip"/></svg></span><span>паяльная<span class="brand-dot">.</span></span></a>
+      <button class="menu-toggle" type="button" aria-controls="main-nav" aria-expanded="false" hidden><svg><use href="#icon-menu"/></svg><span class="sr-only">Меню</span></button>
+      <nav class="site-nav" id="main-nav" aria-label="Главное меню">
+        <a href="#home" aria-current="location">Главная</a>
+        <a href="#services">Услуги</a>
+        <a href="#gallery">Галерея</a>
+        <a href="#contact">Контакты</a>
+      </nav>
+      <a class="button button-outline header-action" href="#contact">Написать <svg><use href="#icon-diagonal"/></svg></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container" id="home" tabindex="-1" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span> Мастерская электроники</p>
+        <h1 id="hero-title">Техника ещё<br> <em>послужит<span>.</span></em></h1>
+        <p class="hero-intro">Ремонтирую телефоны, инженерные калькуляторы и игровые приставки. Разберусь, что случилось, и объясню, есть ли смысл в ремонте.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#contact">Оставить заявку <svg><use href="#icon-arrow"/></svg></a>
+          <a class="text-action" href="#services">Что ремонтирую <span aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="assets/hero.webp" width="864" height="720" alt="Разобранный телефон, аккумулятор и детали на столе">
+        
+      </div>
+    </section>
+
+    <section class="section services" id="services" tabindex="-1" aria-labelledby="services-title">
+      <div class="container">
+        <p class="eyebrow"><span></span> Услуги</p>
+        <h2 id="services-title">Что ремонтирую</h2>
+        <div class="service-grid">
+          <article class="service-card">
+            <span class="service-icon"><svg><use href="#icon-phone"/></svg></span>
+            <h3>Телефоны</h3>
+            <p>Проверяю аккумулятор, разъёмы и экран. Ищу причину, если телефон не заряжается или выключается сам.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-icon"><svg><use href="#icon-calculator"/></svg></span>
+            <h3>Инженерные калькуляторы</h3>
+            <p>Разбираюсь с питанием, залипающими клавишами и пропавшими сегментами на дисплее.</p>
+          </article>
+          <article class="service-card">
+            <span class="service-icon"><svg><use href="#icon-gamepad"/></svg></span>
+            <h3>Приставки и геймпады</h3>
+            <p>Проверяю охлаждение, разъёмы и стики, если приставка шумит, а персонаж движется сам по себе.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery-section container" id="gallery" tabindex="-1" aria-labelledby="gallery-title">
+      <p class="eyebrow"><span></span> Галерея</p>
+      <h2 id="gallery-title">Фото работы</h2>
+      <p class="section-intro">Нажмите на фото, чтобы рассмотреть детали.</p>
+      <div class="gallery">
+        <figure>
+          <a class="gallery-image" href="assets/phone.webp"><img src="assets/phone.webp" alt="Корпус, плата и аккумулятор разобранного телефона" width="1280" height="720" loading="lazy"><span class="image-action" aria-hidden="true"><svg><use href="#icon-diagonal"/></svg></span></a>
+          <figcaption><strong>Мобильный телефон</strong></figcaption>
+        </figure>
+        <figure>
+          <a class="gallery-image" id="calculator-link" href="assets/calculator.webp"><img id="calculator-image" src="assets/calculator.webp" alt="Инженерный калькулятор со снятой крышкой" width="520" height="440" loading="lazy"><span class="image-action" aria-hidden="true"><svg><use href="#icon-diagonal"/></svg></span></a>
+          <figcaption><strong>Инженерный калькулятор</strong></figcaption>
+        </figure>
+        <figure>
+          <a class="gallery-image" href="assets/gamepad.webp"><img src="assets/gamepad.webp" alt="Раскрытый корпус геймпада с платой, моторами и снятым аккумулятором" width="622" height="497" loading="lazy"><span class="image-action" aria-hidden="true"><svg><use href="#icon-diagonal"/></svg></span></a>
+          <figcaption><strong>Игровой контроллер</strong></figcaption>
+        </figure>
+      </div>
+      <dialog class="lightbox" aria-labelledby="photo-title">
+        <div class="lightbox-inner">
+          <button class="lightbox-close" type="button" aria-label="Закрыть фото" autofocus><svg><use href="#icon-close"/></svg></button>
+          <img alt="">
+          <p id="photo-title"></p>
+        </div>
+      </dialog>
+    </section>
+
+    <section class="section contact-section" id="contact" tabindex="-1" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <p class="eyebrow"><span></span> Контакты</p>
+          <h2 id="contact-title">Что сломалось?</h2>
+          <p class="section-intro">Напишите модель и опишите, когда появилась проблема. Если устройство уже разбирали или оно намокло, упомяните это в сообщении.</p>
+          <img class="portrait" src="assets/portrait.webp" alt="Портрет мастера" width="720" height="960" loading="lazy">
+          <div class="contact-links" id="contact-links" hidden>
+            <a data-phone hidden><svg><use href="#icon-handset"/></svg><span></span></a>
+            <a data-email hidden><svg><use href="#icon-mail"/></svg><span></span></a>
+          </div>
+        </div>
+        <form class="contact-form">
+          <div class="field-row">
+            <label for="name">Имя<input id="name" name="name" autocomplete="name" placeholder="Как к вам обращаться" maxlength="80" required></label>
+            <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" maxlength="254" required></label>
+          </div>
+          <label for="message">Сообщение<textarea id="message" name="message" placeholder="Модель устройства и описание проблемы" rows="4" maxlength="1200" required></textarea></label>
+          <button class="button button-primary" type="submit" disabled>Проверить заявку <svg><use href="#icon-arrow"/></svg></button>
+          <p class="form-hint" id="form-hint"></p>
+          <noscript>Для работы формы включите JavaScript.</noscript>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home"><span class="brand-icon"><svg><use href="#icon-chip"/></svg></span><span>паяльная<span class="brand-dot">.</span></span></a>
+      <p>© 2026 Паяльная</p>
+      <div class="footer-links">
+        <a class="footer-contact" data-phone aria-label="Позвонить" hidden><svg><use href="#icon-handset"/></svg><span class="sr-only"></span></a>
+        <a class="footer-contact" data-email aria-label="Написать на email" hidden><svg><use href="#icon-mail"/></svg><span class="sr-only"></span></a>
+        <a data-social="telegram" href="https://t.me/share/url" aria-label="Поделиться в Telegram" title="Поделиться в Telegram" target="_blank" rel="noopener noreferrer"><svg><use href="#icon-telegram"/></svg></a>
+        <a data-social="vk" href="https://vk.com/share.php" aria-label="Поделиться во ВКонтакте" title="Поделиться во ВКонтакте" target="_blank" rel="noopener noreferrer"><svg><use href="#icon-vk"/></svg></a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
